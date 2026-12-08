@@ -1,10 +1,11 @@
+// Salto Urbano — API única (Upstash Redis via REST, sem dependências)
 const RURL = process.env.KV_REST_API_URL || process.env.UPSTASH_REDIS_REST_URL;
 const RTOK = process.env.KV_REST_API_TOKEN || process.env.UPSTASH_REDIS_REST_TOKEN;
 
-const ROOM_MAX = 6;
-const LOBBY_MS = 12000;
-const RACE_MS = 120000;
-const STALE_MS = 6000;
+const ROOM_MAX = 6;          // jogadores por corrida
+const LOBBY_MS = 12000;      // tempo de sala antes da largada
+const RACE_MS = 120000;      // duração máxima da corrida
+const STALE_MS = 6000;       // sem sinal por esse tempo = desconectado
 const POINTS = [10, 6, 4, 3, 2, 1];
 
 async function redis(cmds) {
@@ -47,7 +48,7 @@ module.exports = async (req, res) => {
         ]);
         return res.json({ pts: pairs(out[0]), daily: pairs(out[1]), day, now });
       }
-      case 'score': {
+      case 'score': { // pontuação do desafio diário
         const day = today();
         await redis([
           ['ZADD', 'daily:' + day, 'GT', num(b.score, 0, 1e6), clean(b.name)],

@@ -155,6 +155,53 @@ button:focus-visible,input:focus-visible{outline:3px solid var(--gold);outline-o
 .sw.lk{position:relative}.sw.lk i{opacity:.35}.sw.lk::after{content:'\1F512';position:absolute;font-size:12px}
 .orew{color:var(--gold)!important;font-weight:800}
 .mini{min-height:44px;font-size:14px}
+/* v5: poderes extras (Voo limitado + Tempo lento) e lore Salto Urbano Express */
+.pwp{font-size:13px;padding:5px 10px;gap:6px}
+.pwp[hidden]{display:none}
+.pwp .pb{width:46px;height:7px;border-radius:9px;background:rgba(255,255,255,.16);overflow:hidden;display:block}
+.pwp .pb i{display:block;height:100%;width:100%;border-radius:9px;background:linear-gradient(90deg,#ff8a3d,#ffd23f)}
+#hSlow .pb i{background:linear-gradient(90deg,#6d7bff,#3be8ff)}
+#hSlow.act{background:rgba(59,232,255,.28);box-shadow:0 0 12px rgba(59,232,255,.55)}
+#hVoo.act{background:rgba(255,138,61,.3);box-shadow:0 0 12px rgba(255,160,60,.55)}
+#hSlowT{min-width:44px;text-align:center;font-variant-numeric:tabular-nums}
+kbd{font:800 11px Nunito,sans-serif;background:rgba(255,255,255,.16);border-radius:5px;padding:0 5px;line-height:16px;color:#fff}
+@media (hover:none),(pointer:coarse){.pwp kbd,.pwb kbd{display:none}}
+.pwb{position:fixed;right:max(22px,env(safe-area-inset-right));border-radius:50%;border:0;padding:5px;cursor:pointer;touch-action:none;-webkit-touch-callout:none}
+.pwb[hidden]{display:none}
+.pwb span{display:grid;place-items:center;align-content:center;gap:1px;width:100%;height:100%;border-radius:50%;background:rgba(10,18,38,.86);font:11px/1.05 Bungee,sans-serif;text-align:center}
+.pwb kbd{font-size:9px;line-height:13px;padding:0 4px}
+#bVoo{bottom:calc(max(18px,env(safe-area-inset-bottom)) + 88px);width:70px;height:70px;background:conic-gradient(#ff9a3d calc(var(--p,1)*360deg),rgba(255,255,255,.14) 0)}
+#bVoo span{color:#ffb347}
+#bVoo.on span{background:rgba(120,50,10,.9);color:#fff}
+#bVoo.empty span{color:#7d8aa8}
+#bSlow{bottom:calc(max(18px,env(safe-area-inset-bottom)) + 168px);width:62px;height:62px;background:conic-gradient(#3be8ff calc(var(--p,1)*360deg),rgba(255,255,255,.14) 0)}
+#bSlow span{color:#9fdcff}
+#bSlow.on span{background:rgba(30,40,120,.92);color:#fff}
+#bSlow.cool span{color:#7d8aa8}
+@media (max-height:470px){#bVoo{bottom:max(18px,env(safe-area-inset-bottom));right:calc(max(18px,env(safe-area-inset-right)) + 88px)}#bSlow{bottom:calc(max(18px,env(safe-area-inset-bottom)) + 84px);right:calc(max(18px,env(safe-area-inset-right)) + 92px)}}
+.tag{font:12px Bungee,sans-serif;letter-spacing:.08em;color:var(--teal)!important;margin:0 0 6px!important}
+.go.lb{min-height:44px;font-size:14px;margin-top:10px;width:100%}
+#lore{background:radial-gradient(ellipse at 50% 0,rgba(178,107,255,.35),transparent 60%),linear-gradient(180deg,rgba(8,14,30,.55),rgba(8,14,30,.92)),url(capa.jpg) center/cover no-repeat #1a1030}
+#lore .card{max-width:480px;position:relative;overflow:hidden;border:1px solid rgba(178,107,255,.35);box-shadow:0 20px 60px rgba(0,0,0,.5),0 0 40px rgba(178,107,255,.25)}
+.lhead{display:flex;align-items:center;gap:12px;justify-content:center;margin-bottom:8px}
+.env{width:56px;height:40px;flex:none;position:relative;border-radius:6px;background:linear-gradient(160deg,#fff7ea,#e9d3b6);box-shadow:0 0 18px rgba(255,200,61,.55);transform:rotate(-6deg)}
+.env::before{content:'';position:absolute;inset:0;border-radius:6px;background:linear-gradient(150deg,transparent 49%,#c9a77c 50%,transparent 53%),linear-gradient(210deg,transparent 49%,#c9a77c 50%,transparent 53%)}
+.env::after{content:'EXPRESS';position:absolute;left:50%;top:58%;transform:translate(-50%,-50%) rotate(-8deg);font:8px Bungee,sans-serif;color:#fff;background:#ff3ea5;padding:1px 4px;border-radius:4px;box-shadow:0 0 8px #ff3ea5}
+.lhead .lt{text-align:left}
+.lhead .lt b{display:block;font:22px/1.05 Bungee,sans-serif;color:var(--gold)}
+.lhead .lt small{font:11px Bungee,sans-serif;letter-spacing:.1em;color:var(--teal)}
+.lsl[hidden]{display:none}
+.lsl h2{font:22px/1.1 Bungee,sans-serif;margin:8px 0 6px;color:#fff}
+.lsl p{text-align:left;font-size:15px}
+.lsl b.l{color:#ffd166}.lsl b.a{color:#b9f44a}
+#lcv{display:block;width:100%;max-width:400px;height:auto;margin:6px auto 2px;border-radius:14px;background:linear-gradient(180deg,#0c1530,#3c3a6b 70%,#1b1828 70%)}
+.ltools{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:6px;text-align:left}
+.ltools li{background:rgba(255,255,255,.07);border-radius:12px;padding:8px 12px;font-size:14px;line-height:1.35}
+.ltools li b{font:13px Bungee,sans-serif;color:var(--gold)}
+.ldots{display:flex;gap:6px;justify-content:center;margin-top:12px}
+.ldots i{width:9px;height:9px;border-radius:50%;background:rgba(255,255,255,.25)}
+.ldots i.on{background:var(--gold);box-shadow:0 0 8px var(--gold)}
+#lNext.fin{background:linear-gradient(90deg,#ffc83d,#ff8a3d)}
 </style>
 </head>
 <body>
@@ -167,6 +214,8 @@ button:focus-visible,input:focus-visible{outline:3px solid var(--gold);outline-o
     <div class="pill"><span id="hd">0</span>m</div>
     <div class="pill" id="htp" hidden>⏱ <span id="ht">60</span></div>
     <div class="pill" id="hpp" hidden>#<span id="hp">1</span>/<span id="hn">1</span></div>
+    <div class="pill pwp" id="hVoo" hidden title="Voo limitado: segure F ou E">🚀 Voo <span class="pb"><i id="hVooB"></i></span><kbd>F</kbd></div>
+    <div class="pill pwp" id="hSlow" hidden title="Tempo lento: aperte Q ou T">⏱️ <span id="hSlowT">Pronto</span><span class="pb"><i id="hSlowB"></i></span><kbd>Q</kbd></div>
   </div>
   <div class="btns">
     <button class="ib" id="bm" aria-label="Som">♪</button>
@@ -178,6 +227,7 @@ button:focus-visible,input:focus-visible{outline:3px solid var(--gold);outline-o
 <div class="ov" id="menu">
   <div class="card">
     <h1>Salto Urbano</h1>
+    <p class="tag">✉ Salto Urbano Express · entregas pelos telhados</p>
     <span class="on" id="online" hidden><i></i><span>conectando…</span></span>
     <div class="nick"><label for="nick">Apelido</label><input id="nick" maxlength="14" autocomplete="off" placeholder="Seu nome no ranking"></div>
     <button class="go big" id="bRace">Corrida<small id="raceSub">Contra 3 rivais da CPU · vale pontos de liga</small></button>
@@ -188,7 +238,8 @@ button:focus-visible,input:focus-visible{outline:3px solid var(--gold);outline-o
       <button class="go sec" id="bOpt">Opções</button>
     </div>
     <button class="go big skb" id="bSkins">Skins &amp; Recompensas<small id="skSub">2/8 skins</small></button>
-    <p class="mut" style="margin-top:14px">5 corações: cada batida tira 1, pegue ❤ para recuperar · Toque ou Espaço para pular · no ar, de novo = pulo duplo · segure para ir mais alto · Shift ou botão = habilidade (Luna e Artemis)</p>
+    <button class="go sec lb" id="bLore">📜 História · Salto Urbano Express</button>
+    <p class="mut" style="margin-top:14px">5 corações: cada batida tira 1, pegue ❤ para recuperar · Toque ou Espaço para pular · no ar, de novo = pulo duplo · segure para ir mais alto · Shift ou botão = habilidade (Luna e Artemis) · segure F/E ou botão Voo = 🚀 voo limitado · Q/T ou botão Lento = ⏱️ tempo lento</p>
   </div>
 </div>
 
@@ -316,9 +367,38 @@ button:focus-visible,input:focus-visible{outline:3px solid var(--gold);outline-o
   </div>
 </div>
 
+<!-- v5: LORE · SALTO URBANO EXPRESS -->
+<div class="ov" id="lore" hidden>
+  <div class="card">
+    <div class="lhead"><span class="env" aria-hidden="true"></span><span class="lt"><small>Entrega expressa</small><b>Salto Urbano Express</b></span></div>
+    <div class="lsl" data-s="0">
+      <h2>A cidade parou</h2>
+      <p>O trânsito travou de vez e os <b>drones corporativos</b> dominaram as ruas. Cartas, contratos e malotes urgentes estão presos no caos, e o prazo está correndo.</p>
+      <p>Lá embaixo ninguém passa. Lá em cima, só uma dupla consegue.</p>
+    </div>
+    <div class="lsl" data-s="1" hidden>
+      <h2>Luna &amp; Artemis</h2>
+      <canvas id="lcv" width="400" height="150" role="img" aria-label="Luna com a mochila propulsora e Artemis correndo pelos telhados com um envelope expresso"></canvas>
+      <p><b class="l">Luna</b>, a velocista com mochila propulsora, e <b class="a">Artemis</b>, a estrategista de precisão, são as entregadoras da <b>Salto Urbano Express</b>: cruzam os telhados e invadem os prédios comerciais para entregar o que não pode atrasar.</p>
+    </div>
+    <div class="lsl" data-s="2" hidden>
+      <h2>A missão</h2>
+      <ul class="ltools">
+        <li><b>🚀 Propulsor de voo</b> · segure <kbd>F</kbd>/<kbd>E</kbd> ou o botão <b>Voo</b>: 2,5 s de combustível para planar sobre vãos e robôs. Recarrega correndo no chão.</li>
+        <li><b>⏱️ Foco temporal</b> · aperte <kbd>Q</kbd>/<kbd>T</kbd> ou o botão <b>Lento</b>: o caos fica em câmera lenta por 4,5 s. Recarga de 12 s.</li>
+        <li><b>❤ 5 corações</b> · proteja cada um, atravesse cada trecho de 700 m e entregue o malote expresso no destino!</li>
+      </ul>
+    </div>
+    <div class="ldots" id="lDots"><i class="on"></i><i></i><i></i></div>
+    <div class="acts"><button class="go" id="lNext">Próximo</button><button class="go sec" id="lSkip">Pular</button></div>
+  </div>
+</div>
+
 <div class="toast" id="toast"></div>
 <div id="safe"></div>
 <button class="dash" id="bDash" hidden aria-label="Impulso aéreo"><span id="bDashT">IMPULSO</span></button>
+<button class="pwb" id="bVoo" hidden aria-label="Voo limitado (segure)"><span>🚀<br>VOO<kbd>F</kbd></span></button>
+<button class="pwb" id="bSlow" hidden aria-label="Tempo lento"><span id="bSlowT">⏱️<br>LENTO<kbd>Q</kbd></span></button>
 
 <script>
 {
@@ -326,6 +406,9 @@ button:focus-visible,input:focus-visible{outline:3px solid var(--gold);outline-o
 const C={g:2600,jump:880,djump:760,cut:340,coy:.1,buf:.13,pw:26,ph:42,startX:170,worldH:540,minW:520,coinPts:10,timeLimit:60,raceMs:120000,tickMs:340,dashT:.22,dashMul:1.8,dashCd:3,rollMax:.55,rollMin:.3,rollDist:176,rollH:20,rollCd:3,killPts:15,stomp:560,botW:28,botH:30,botRange:100};
 Object.assign(C,{stageM:700,launch:.45,guardW:30,guardH:40,guardRange:110,guardPts:25,lintel:62,deskW:58,deskH:36,bumpT:.45,bumpBack:26,timePts:60,noHitPts:200,stepMax:18,subStep:1/120});
 Object.assign(C,{maxH:5,invT:1.5,lifePts:50}); // v4: 5 corações, invencível 1,5 s após dano, coração extra com vida cheia = +50
+// v5: poderes extras. Voo: 2,5 s de combustível, recarrega 0,45/s no chão (+0,06 por moeda, +1 s por Coração de Vida, tanque cheio a cada fase)
+// Tempo lento: jogo a 0,5× por 4,5 s (tempo real), recarga de 12 s. Desligados na corrida ao vivo (fantasmas em tempo real).
+Object.assign(C,{flyMax:2.5,flyRe:.45,flyCoin:.06,flyLife:1,flyV:250,flyResp:5.5,flyTop:70,slowT:4.5,slowCd:12,slowK:.5});
 // fases em sequência (Treino Infinito, Diário e Regras): telhados → prédio → telhados → ...
 const BIOMES={roof:'Telhados',int:'Dentro do prédio'};
 const biomeOf=i=>i%2?'int':'roof';
@@ -491,8 +574,26 @@ const sfx={
   total:()=>{tone(523,.1,'square',.06);setTimeout(()=>tone(784,.1,'square',.06),90);setTimeout(()=>tone(1046,.22,'square',.07),180)},
   crack:()=>{tone(180,.12,'square',.07,60);tone(90,.18,'sawtooth',.05,40)},
   beep:()=>tone(660,.1,'square',.06),go:()=>tone(1320,.3,'square',.07),
-  win:()=>{tone(660,.12,'square',.07);setTimeout(()=>tone(880,.12,'square',.07),120);setTimeout(()=>tone(1320,.25,'square',.07),240)}
+  win:()=>{tone(660,.12,'square',.07);setTimeout(()=>tone(880,.12,'square',.07),120);setTimeout(()=>tone(1320,.25,'square',.07),240)},
+  flyOn:()=>{tone(260,.22,'sawtooth',.035,900);tone(1800,.18,'sine',.02,700)},
+  slowOn:()=>{tone(900,.55,'sine',.09,180);tone(1400,.05,'square',.03);setTimeout(()=>tone(700,.06,'square',.03),140)},
+  slowOff:()=>{tone(220,.4,'sine',.08,880);setTimeout(()=>tone(1320,.08,'square',.03),300)},
+  clock:()=>tone(1250,.035,'square',.018),
+  ready:()=>{tone(1046,.07,'sine',.06);setTimeout(()=>tone(1568,.1,'sine',.06),70)}
 };
+// zumbido contínuo do propulsor enquanto voa
+function hum(on){
+  if(!ac||opts.sound==='off')on=false;
+  if(on&&!PW.hum){
+    const t=ac.currentTime,o=ac.createOscillator(),o2=ac.createOscillator(),f=ac.createBiquadFilter(),g=ac.createGain();
+    o.type='sawtooth';o.frequency.setValueAtTime(72,t);o2.type='triangle';o2.frequency.setValueAtTime(146,t);
+    f.type='lowpass';f.frequency.setValueAtTime(520,t);g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(.05,t+.08);
+    o.connect(f);o2.connect(f);f.connect(g).connect(ac.destination);o.start(t);o2.start(t);PW.hum={o,o2,f,g};
+  }else if(!on&&PW.hum){
+    const h=PW.hum,t=ac.currentTime;PW.hum=null;
+    try{h.g.gain.cancelScheduledValues(t);h.g.gain.setValueAtTime(Math.max(.0001,h.g.gain.value),t);h.g.gain.exponentialRampToValueAtTime(.0001,t+.12);h.o.stop(t+.15);h.o2.stop(t+.15)}catch(e){}
+  }else if(on&&PW.hum){const t=ac.currentTime;PW.hum.f.frequency.setTargetAtTime(420+300*Math.min(1,PW.fuel/C.flyMax)+Math.sin(time*20)*60,t,.05)}
+}
 let toastT=0;
 // avisos: os importantes (missão, skin nova) entram numa fila e não se atropelam
 const tq=[];let tBusy=false;
@@ -515,6 +616,8 @@ let game={kind:'solo'},PH={},state='menu',plats=[],coins=[],hz=[],ceils=[],camX=
 // placar acumulado entre fases
 let hearts=5,lifes=[],trail=[],hitsRun=0;
 let stg=null,stageNo=0,distDone=0,nKillPts=0,nBonus=0,nBumps=0,stagesDone=0,cleanStage=false,flashT=0,thirds=null,cleanT=0;
+const PW={fuel:2.5,kHold:false,tHold:false,fly:false,wasFly:false,slow:0,cd:0,ts:1,hum:null,tick:0};
+const powersOn=()=>game.kind!=='race';
 const P={x:0,y:0,vy:0,ground:false,coy:0,buf:0,air:true,hold:false,sq:1,run:0,dead:false,dash:0,cd:0,roll:0,rollT:1,debt:false,bump:0,inv:0};
 const stageMode=()=>game.kind==='daily'||game.kind==='rule'||(game.kind==='solo'&&opts.mode==='inf');
 const newThirds=()=>[0,1,2].map(()=>({got:0,miss:0,k:0}));
@@ -687,6 +790,7 @@ function startStage(){
   coinRow(520,370,4);genX=950;genY=400;generate();
   Object.assign(P,{x:C.startX,y:400-C.ph,vy:0,ground:true,coy:0,buf:0,air:true,hold:false,sq:1,run:0,dead:false,dash:0,cd:0,roll:0,rollT:1,debt:false,bump:0,inv:0});
   parts.forEach(p=>p.life=0);
+  PW.fuel=C.flyMax;PW.fly=PW.wasFly=false;PW.slow=0;PW.cd=0;PW.ts=1; // cada trecho começa com tanque cheio e foco pronto
 }
 function reset(){
   setupPhysics();
@@ -714,6 +818,19 @@ function rollPress(){
   sfx.roll();const tc=trailOf(opts.char,opts.skin);puff(P.x+4,P.y+C.ph-2,8,tc[0],140,20);puff(P.x+4,P.y+C.ph-2,4,tc[1],110,20);
 }
 function abilityPress(){opts.char==='luna'?dashPress():rollPress()}
+// v5: Tempo lento (foco temporal)
+function slowPress(){
+  initAudio();
+  if(state!=='play'||!powersOn()||P.dead||PW.slow>0||PW.cd>0)return;
+  PW.slow=C.slowT;PW.tick=0;sfx.slowOn();toast2('⏱️ Foco temporal: câmera lenta!');
+  puff(P.x+C.pw/2,P.y+C.ph/2,14,'#3be8ff',200,20);puff(P.x+C.pw/2,P.y+C.ph/2,8,'#b26bff',150,20);
+}
+const bVoo=$('bVoo'),bSlow=$('bSlow');
+bVoo.addEventListener('pointerdown',e=>{e.preventDefault();e.stopPropagation();initAudio();PW.tHold=true;try{bVoo.setPointerCapture(e.pointerId)}catch(_){}});
+for(const ev of ['pointerup','pointercancel','lostpointercapture'])bVoo.addEventListener(ev,()=>{PW.tHold=false});
+bVoo.addEventListener('contextmenu',e=>e.preventDefault());
+bSlow.addEventListener('pointerdown',e=>{e.preventDefault();e.stopPropagation();slowPress()});
+addEventListener('blur',()=>{PW.kHold=PW.tHold=false});
 const bD=$('bDash');
 bD.addEventListener('pointerdown',e=>{e.preventDefault();e.stopPropagation();abilityPress()});
 cv.addEventListener('pointerdown',e=>{e.preventDefault();press()});
@@ -725,12 +842,14 @@ addEventListener('keydown',e=>{
     if(e.target.tagName==='BUTTON'&&e.code==='Space')return;
     e.preventDefault();if(e.repeat)return;press()}
   if(e.code==='ShiftLeft'||e.code==='ShiftRight'){e.preventDefault();if(!e.repeat)abilityPress()}
+  if(e.code==='KeyF'||e.code==='KeyE'){if(state==='play'){e.preventDefault();initAudio();PW.kHold=true}}
+  if(e.code==='KeyQ'||e.code==='KeyT'){if(state==='play'){e.preventDefault();if(!e.repeat)slowPress()}}
   if(e.code==='KeyP'||e.code==='Escape')togglePause();
 });
-addEventListener('keyup',e=>{if(['Space','ArrowUp','KeyW'].includes(e.code))release()});
+addEventListener('keyup',e=>{if(['Space','ArrowUp','KeyW'].includes(e.code))release();if(e.code==='KeyF'||e.code==='KeyE')PW.kHold=false});
 
 // ===== TELAS =====
-const OVS=['menu','opt','chal','rank','lobby','pause','over','rres','tally','skins'];
+const OVS=['menu','opt','chal','rank','lobby','pause','over','rres','tally','skins','lore'];
 function show(id){OVS.forEach(k=>$(k).hidden=k!==id)}
 function hudFor(){
   $('htp').hidden=!(game.kind==='solo'&&opts.mode==='time');
@@ -738,7 +857,7 @@ function hudFor(){
   $('bp').hidden=game.kind==='race';
 }
 function startGame(){initAudio();reset();state='play';show(null);hudFor();last=performance.now()}
-function home(){bD.hidden=true;stopRace();game={kind:'solo'};reset();state='menu';show('menu');$('htp').hidden=true;$('hpp').hidden=true;$('bp').hidden=false;hello()}
+function home(){bD.hidden=true;PW.kHold=PW.tHold=false;stopRace();game={kind:'solo'};reset();state='menu';show('menu');$('htp').hidden=true;$('hpp').hidden=true;$('bp').hidden=false;hello()}
 function togglePause(){
   if(game.kind==='race')return;
   if(state==='play'){state='pause';show('pause')}
@@ -921,8 +1040,8 @@ function finishStage(){
   checkUnlocks();
   const nx=biomeOf(s.i+1);
   $('tK').textContent='Fase '+(s.i+1)+' · '+BIOMES[s.biome];
-  $('tT').textContent=dmg?'Fase concluída!':'Fase perfeita!';
-  $('tN').textContent='Próxima: Fase '+(s.i+2)+' · '+BIOMES[nx]+(nx==='int'?' (teto baixo, portas e seguranças)':' · '+SCN[roofScene(s.i+1)])+' · ❤ '+hearts+'/'+C.maxH;
+  $('tT').textContent=dmg?'Entrega concluída!':'Entrega perfeita!';
+  $('tN').textContent='Próximo malote: Fase '+(s.i+2)+' · '+BIOMES[nx]+(nx==='int'?' (teto baixo, portas e seguranças)':' · '+SCN[roofScene(s.i+1)])+' · ❤ '+hearts+'/'+C.maxH;
   $('bNext').textContent='Próxima fase';
   $('tL').innerHTML=rows.map(r=>`<li><b>${r[0]}</b><small>${esc(r[1])}</small><em>0</em></li>`).join('');
   $('tP').textContent='0';$('tG').textContent=before;
@@ -1122,10 +1241,17 @@ function fallBack(){
   toast2('−1 ❤ · de volta '+(stg&&stg.biome==='int'?'ao andar':'ao telhado'));
 }
 function getLife(l,y){
-  l.got=true;
+  l.got=true;PW.fuel=Math.min(C.flyMax,PW.fuel+C.flyLife);
   if(hearts<C.maxH){hearts++;sfx.heal();toast2('+1 ❤ Coração de Vida')}
   else{nBonus+=C.lifePts;sfx.coin();toast2('Vida cheia: +'+C.lifePts+' pontos')}
   puff(l.x,y,18,'#ff7aa2',220,50);puff(l.x,y,10,'#ffffff',150,30);
+}
+// chama do propulsor: partículas saindo da mochila para trás e para baixo, na cor da skin
+function jet(){
+  const tc=trailOf(opts.char,opts.skin),cols=[tc[0],tc[1],'#ffb347','#fff1b8'];
+  for(let i=0,k=0;i<parts.length&&k<2;i++){const p=parts[i];if(p.life>0)continue;k++;
+    p.x=P.x+C.pw/2-9+Math.random()*4;p.y=P.y+C.ph*.5+Math.random()*6;p.vx=-60-Math.random()*90;p.vy=120+Math.random()*160;
+    p.max=p.life=.18+Math.random()*.22;p.col=cols[(Math.random()*cols.length)|0];p.sz=2+Math.random()*3.5}
 }
 function die(){
   if(P.dead)return;P.dead=true;P.roll=0;dyingT=.7;sfx.die();shake(10,.35);
@@ -1160,7 +1286,17 @@ function update(dt){
     if(P.ground||P.coy>0){P.vy=-PH.jump;P.ground=false;P.coy=0;P.buf=0;P.sq=opts.char==='runner'?.7:1.1;sfx.jump();puff(P.x+C.pw/2,P.y+C.ph,6,'#e9d3b6',120,40)}
     else if(P.air&&!PH.noDouble){P.vy=-PH.djump;P.air=false;P.buf=0;P.sq=.75;nDj++;sfx.djump();puff(P.x+C.pw/2,P.y+C.ph,10,'#fff1b8',160,0)}
   }
+  // v5: Voo limitado: propulsor anula a gravidade e sobe suave até o teto de voo; gasta combustível
+  PW.fly=!fin&&!P.dead&&powersOn()&&(PW.kHold||PW.tHold)&&PW.fuel>0&&P.dash<=0&&P.roll<=0;
+  if(PW.fly){
+    PW.fuel=Math.max(0,PW.fuel-dt);
+    if(P.ground){P.ground=false;P.coy=0;P.vy=Math.min(P.vy,-170)}
+    const top=ceils.length?-1e9:C.flyTop,tv=P.y<top+40?Math.max(-60,Math.min(120,(top-P.y)*3)):-C.flyV;
+    P.vy+=(tv-P.vy)*Math.min(1,dt*C.flyResp);P.buf=0;
+    if(Math.random()<dt*70)jet();
+  }else if(P.ground&&PW.fuel<C.flyMax)PW.fuel=Math.min(C.flyMax,PW.fuel+dt*C.flyRe);
   if(P.dash>0){P.dash-=dt;P.vy=0;puff(P.x+2,P.y+C.ph*.5,1,trailOf(opts.char,opts.skin)[1],50,0)}
+  else if(PW.fly){if(P.y<C.flyTop-30){P.y=C.flyTop-30;if(P.vy<0)P.vy=0}}
   else{
     if(!P.hold&&P.vy<-C.cut*(PH.jump/C.jump))P.vy=-C.cut*(PH.jump/C.jump);
     P.vy=Math.min(P.vy+PH.g*dt,1500);
@@ -1193,7 +1329,7 @@ function update(dt){
   P.sq+=(1-P.sq)*Math.min(1,dt*12);
   P.run+=dt*speed*.045;
   // rastro da skin (impulso da Luna / rolamento do Artemis)
-  if(!P.dead&&(P.dash>0||P.roll>0)){
+  if(!P.dead&&(P.dash>0||P.roll>0||PW.fly)){
     const tc=trailOf(opts.char,opts.skin),tx=P.x+C.pw/2-(P.roll>0?2:8),ty=P.y+C.ph*(P.roll>0?.72:.42),lt=trail[trail.length-1];
     if(!lt||Math.abs(tx-lt.x)>5){trail.push({x:tx,y:ty,life:.32,c:tc[0],c2:tc[1],w:P.roll>0?10:8});if(trail.length>60)trail.shift()}
   }
@@ -1204,7 +1340,7 @@ function update(dt){
   const cx=P.x+C.pw/2,cy=P.y+C.ph/2,ti=thirds?third():0;
   for(const c of coins){
     if(c.got)continue;
-    if(Math.abs(c.x-cx)<24&&Math.abs(c.y-cy)<32){c.got=true;nCoins++;if(thirds)thirds[ti].got++;sfx.coin();puff(c.x,c.y,12,'#ffc83d',220,40);puff(c.x,c.y,4,'#fff1b8',140,20)}
+    if(Math.abs(c.x-cx)<24&&Math.abs(c.y-cy)<32){c.got=true;nCoins++;PW.fuel=Math.min(C.flyMax,PW.fuel+C.flyCoin);if(thirds)thirds[ti].got++;sfx.coin();puff(c.x,c.y,12,'#ffc83d',220,40);puff(c.x,c.y,4,'#fff1b8',140,20)}
     else if(!c.miss&&c.x<P.x-30){c.miss=true;if(thirds)thirds[ti].miss++}
   }
   for(const l of lifes){if(l.got)continue;const ly=l.y+Math.sin(time*3+l.ph)*5;if(Math.abs(l.x-cx)<26&&Math.abs(ly-cy)<36)getLife(l,ly)}
@@ -1728,9 +1864,32 @@ function drawOverlay(){ // flash de trombada + faixa de abertura da fase
     ctx.setTransform(dpr,0,0,dpr,0,0);ctx.globalAlpha=a;ctx.textAlign='center';
     ctx.fillStyle='rgba(10,18,38,.55)';ctx.fillRect(0,H*.3-38+dy,W,70);
     ctx.font='30px Bungee,sans-serif';ctx.fillStyle='#ffc83d';ctx.fillText('FASE '+(stg.i+1),W/2,H*.3+dy);
-    ctx.font='800 16px Nunito,sans-serif';ctx.fillStyle='#fff7ea';ctx.fillText(BIOMES[stg.biome]+(stg.biome==='roof'&&opts.scene==='cycle'?' · '+SCN[roofScene(stg.i)]:'')+' · '+C.stageM+' m',W/2,H*.3+22+dy);
+    ctx.font='800 16px Nunito,sans-serif';ctx.fillStyle='#fff7ea';ctx.fillText('✉ Entrega expressa · '+BIOMES[stg.biome]+(stg.biome==='roof'&&opts.scene==='cycle'?' · '+SCN[roofScene(stg.i)]:'')+' · '+C.stageM+' m',W/2,H*.3+22+dy);
     ctx.textAlign='start';ctx.globalAlpha=1;
   }
+}
+// v5: chama do propulsor (cone com brilho) atrás da mochila
+function drawJet(){
+  const tc=trailOf(opts.char,opts.skin),x=P.x-camX+C.pw/2-10,y=P.y+C.ph*.42,f=.75+Math.random()*.5,L=22*f;
+  ctx.save();ctx.globalCompositeOperation='lighter';
+  const g=ctx.createLinearGradient(x,y,x-L*.55,y+L);g.addColorStop(0,'#fff7d6');g.addColorStop(.35,tc[0]);g.addColorStop(1,'rgba(255,120,40,0)');
+  ctx.fillStyle=g;ctx.beginPath();ctx.moveTo(x-4,y-2);ctx.lineTo(x+4,y+2);ctx.lineTo(x-L*.55,y+L);ctx.closePath();ctx.fill();
+  ctx.globalAlpha=.35;ctx.fillStyle=tc[1];ctx.beginPath();ctx.arc(x,y+2,7*f,0,7);ctx.fill();
+  ctx.restore();
+  ctx.fillStyle='#2b3245';ctx.beginPath();ctx.roundRect(x-3,y-8,7,13,2);ctx.fill();ctx.fillStyle=tc[0];ctx.fillRect(x-2,y-6,5,2);
+}
+// v5: vinheta "bullet time" ciano/índigo enquanto o tempo lento está ativo
+function drawSlow(){
+  const k=Math.max(0,Math.min(1,(1-PW.ts)/(1-C.slowK)));if(k<=.01)return;
+  const W=cv.width,H=cv.height;ctx.setTransform(1,0,0,1,0,0);
+  const g=ctx.createRadialGradient(W/2,H/2,Math.min(W,H)*.28,W/2,H/2,Math.hypot(W,H)*.56);
+  g.addColorStop(0,'rgba(40,60,200,0)');g.addColorStop(.7,'rgba(60,70,220,'+(.16*k).toFixed(3)+')');g.addColorStop(1,'rgba(59,232,255,'+(.42*k).toFixed(3)+')');
+  ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
+  ctx.globalAlpha=.08*k;ctx.fillStyle='#8fa0ff';ctx.fillRect(0,0,W,H);ctx.globalAlpha=1;
+  const pulse=.5+.5*Math.sin(performance.now()/120);
+  ctx.strokeStyle='rgba(59,232,255,'+((.35+.3*pulse)*k).toFixed(3)+')';ctx.lineWidth=4*dpr;ctx.strokeRect(2*dpr,2*dpr,W-4*dpr,H-4*dpr);
+  if(PW.slow>0){ctx.setTransform(dpr,0,0,dpr,0,0);ctx.textAlign='center';ctx.font='26px Bungee,sans-serif';ctx.globalAlpha=.85*k;ctx.fillStyle='#bff6ff';
+    ctx.shadowColor='#3be8ff';ctx.shadowBlur=12;ctx.fillText('⏱ '+PW.slow.toFixed(1).replace('.',',')+' s',W/dpr/2,H/dpr*.18+20);ctx.shadowBlur=0;ctx.globalAlpha=1;ctx.textAlign='start'}
 }
 function draw(){
   const S=sceneNow(),inside=stg&&stg.biome==='int';
@@ -1761,12 +1920,14 @@ function draw(){
   drawTrail();
   const pose=P.roll>0?'roll':P.dash>0?'dash':P.ground?'run':P.vy<0?'jump':'fall',k=speedK();
   if(k>.35&&!P.dead&&state==='play')drawChar(opts.char,P.x-camX+C.pw/2-10-14*k,P.y+C.ph,P.sq,P.run-.6,pose,false,opts.skin,.16*k,{vy:P.vy,rp:1-P.roll/P.rollT});
+  if(PW.fly&&!P.dead)drawJet();
   const blink=!P.dead&&P.inv>0&&(time*16|0)%2?.3:P.bump>0&&(time*20|0)%2?.45:1;
   drawChar(opts.char,P.x-camX+C.pw/2,P.y+C.ph,P.sq,P.run,pose,P.dead,opts.skin,blink,{vy:P.vy,rp:1-P.roll/P.rollT});
   for(const p of parts)if(p.life>0){ctx.globalAlpha=p.life/p.max;ctx.fillStyle=p.col;ctx.fillRect(p.x-camX,p.y,p.sz,p.sz)}
   ctx.globalAlpha=1;
   if(!inside)drawFg(S);
   drawSpeed();
+  drawSlow();
   drawOverlay();
   drawTimeline();
   ctx.globalAlpha=1;
@@ -1785,7 +1946,13 @@ function frame(now){
   const dt=Math.max(0,Math.min(.05,(now-last)/1000));last=now;
   // passo fixo pequeno (até 1/120 s): física igual em 30, 60 ou 120 Hz e sem atravessar obstáculo em alta velocidade
   const live=()=>state==='play'||state==='tally'||(state==='over'&&P.dead&&dyingT>0);
-  if(live()){const n=Math.max(1,Math.ceil(dt/C.subStep));for(let i=0;i<n&&live();i++)update(dt/n);if(state==='tally')tallyTick(dt)}
+  // v5: tempo lento conta em tempo real; o mundo (física, câmera, tempo da fase) roda em dt×escala
+  if(state==='play'){
+    if(PW.slow>0){PW.slow-=dt;if((PW.tick-=dt)<=0){PW.tick=.5;sfx.clock()}if(PW.slow<=0||P.dead){PW.slow=0;PW.cd=C.slowCd;sfx.slowOff()}}
+    else if(PW.cd>0){PW.cd-=dt;if(PW.cd<=0){PW.cd=0;sfx.ready();toast2('⏱️ Tempo lento pronto')}}
+  }else if(state!=='pause'&&PW.slow>0){PW.slow=0;PW.cd=C.slowCd}
+  const tsT=state==='play'&&PW.slow>0?C.slowK:1;PW.ts+=(tsT-PW.ts)*Math.min(1,dt*9);if(Math.abs(PW.ts-tsT)<.003)PW.ts=tsT;
+  if(live()){const wd=dt*(state==='play'?PW.ts:1),n=Math.max(1,Math.ceil(wd/C.subStep));for(let i=0;i<n&&live();i++)update(wd/n);if(state==='tally')tallyTick(dt)}
   else if(state==='over'&&game.kind==='race'&&race){time+=dt;speed=speedAt(camX+C.startX);camX+=speed*dt;generate();simBots(dt)}
   else if(state!=='pause'){time+=dt;P.run+=dt*4}
   draw();
@@ -1802,11 +1969,70 @@ function frame(now){
   if(bD.hidden===showD)bD.hidden=!showD;
   if(showD){const art=opts.char==='artemis',p=P.cd>0?1-P.cd/(art?C.rollCd:C.dashCd):1;bD.style.setProperty('--p',p.toFixed(3));
     bD.classList.toggle('cool',art?(p<1||!P.ground||P.roll>0):(p<1||P.ground||!P.air))}
+  // v5: HUD e botões dos poderes
+  if(state!=='play')PW.fly=false;
+  if(PW.fly&&!PW.wasFly)sfx.flyOn();
+  PW.wasFly=PW.fly;hum(PW.fly&&state==='play');
+  const showP=(state==='play'||state==='tally')&&powersOn()&&!P.dead;
+  if($('hVoo').hidden===showP){$('hVoo').hidden=$('hSlow').hidden=!showP}
+  const showB=showP&&state==='play';
+  if(bVoo.hidden===showB){bVoo.hidden=bSlow.hidden=!showB}
+  if(showP){
+    const fp=PW.fuel/C.flyMax;$('hVooB').style.width=(fp*100).toFixed(1)+'%';$('hVoo').classList.toggle('act',PW.fly);
+    bVoo.style.setProperty('--p',fp.toFixed(3));bVoo.classList.toggle('on',PW.fly);bVoo.classList.toggle('empty',PW.fuel<=.01);
+    const act=PW.slow>0,sp=act?PW.slow/C.slowT:PW.cd>0?1-PW.cd/C.slowCd:1;
+    const txt=act?PW.slow.toFixed(1).replace('.',',')+'s':PW.cd>0?Math.ceil(PW.cd)+'s':'Pronto';
+    if($('hSlowT').textContent!==txt){$('hSlowT').textContent=txt;$('bSlowT').innerHTML=act||PW.cd>0?'⏱️<br>'+txt:'⏱️<br>LENTO<kbd>Q</kbd>'}
+    $('hSlowB').style.width=(sp*100).toFixed(1)+'%';$('hSlow').classList.toggle('act',act);
+    bSlow.style.setProperty('--p',sp.toFixed(3));bSlow.classList.toggle('on',act);bSlow.classList.toggle('cool',!act&&PW.cd>0);
+  }
+  if(!$('lore').hidden)drawLore();
   if(!$('opt').hidden)drawPreview();
   if(!$('skins').hidden)drawSkinPreviews();
   requestAnimationFrame(frame);
 }
+// ===== v5: LORE · SALTO URBANO EXPRESS =====
+let loreI=0,loreFrom='menu';
+function loreGo(i){
+  loreI=i;document.querySelectorAll('#lore .lsl').forEach(el=>el.hidden=+el.dataset.s!==i);
+  [...$('lDots').children].forEach((d,k)=>d.classList.toggle('on',k===i));
+  const last=i===2;$('lNext').textContent=last?'Começar entrega!':'Próximo';$('lNext').classList.toggle('fin',last);
+}
+function openLore(from){loreFrom=from||'menu';loreGo(0);show('lore')}
+function closeLore(start){
+  store.set('lore.v5',1);
+  if(start){game={kind:'solo'};startGame();sfx.go()}else show(loreFrom);
+}
+$('lNext').onclick=()=>{initAudio();if(loreI<2){loreGo(loreI+1);sfx.beep()}else closeLore(true)};
+$('lSkip').onclick=()=>{initAudio();closeLore(false)};
+$('bLore').onclick=()=>{initAudio();openLore('menu')};
+const lcv=$('lcv'),lctx=lcv.getContext('2d');
+function drawLore(){
+  if(loreI!==1)return;
+  const main=ctx;ctx=lctx;const W=lcv.width,H=lcv.height,gy=H*.7,t=time;
+  ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,W,H);
+  ctx.fillStyle='#ecf0ff';ctx.globalAlpha=.8;ctx.beginPath();ctx.arc(W*.82,30,14,0,7);ctx.fill();ctx.globalAlpha=1;
+  for(let i=0;i<9;i++){const bx=((i*58-t*30)%(W+60)+W+60)%(W+60)-60,bh=30+((i*37)%40);ctx.fillStyle='#1d2748';ctx.fillRect(bx,gy-bh,48,bh);
+    ctx.fillStyle=NEON[i%NEON.length];ctx.globalAlpha=.6;ctx.fillRect(bx+8,gy-bh+8,6,4);ctx.fillRect(bx+28,gy-bh+16,6,4);ctx.globalAlpha=1}
+  ctx.fillStyle='#141a2e';ctx.fillRect(0,gy,W,H-gy);ctx.fillStyle='#b26bff';ctx.globalAlpha=.7;ctx.fillRect(0,gy,W,2);ctx.globalAlpha=1;
+  // drone corporativo ao fundo
+  const dx=W*.62+Math.sin(t*1.3)*30,dyy=34+Math.sin(t*2)*6;ctx.fillStyle='#3a4256';ctx.fillRect(dx-12,dyy-3,24,6);ctx.fillStyle='#ff4d6d';ctx.beginPath();ctx.arc(dx,dyy+4,3,0,7);ctx.fill();
+  ctx.fillStyle='#9aa3bd';ctx.fillRect(dx-16,dyy-6,10,2);ctx.fillRect(dx+6,dyy-6,10,2);
+  // Luna voando com o propulsor (esq.) e Artemis correndo (dir.)
+  const ly=gy-26+Math.sin(t*3)*5,ls=skinOf('luna',opts.sk.luna),lx=W*.3;
+  ctx.globalCompositeOperation='lighter';
+  for(let j=0;j<6;j++){ctx.globalAlpha=.7*(1-j/6);ctx.fillStyle=j%2?ls.t2:'#ffb347';ctx.beginPath();ctx.arc(lx-14-j*7,ly-18+j*5,5*(1-j/8),0,7);ctx.fill()}
+  ctx.globalCompositeOperation='source-over';ctx.globalAlpha=1;
+  ctx.setTransform(1.7,0,0,1.7,lx,ly);drawChar('luna',0,0,1,t*9,'jump',false,opts.sk.luna,1);
+  ctx.setTransform(1.7,0,0,1.7,W*.62,gy);drawChar('artemis',0,0,1,t*9+1,'run',false,opts.sk.artemis,1);
+  // envelope expresso
+  ctx.setTransform(1,0,0,1,0,0);const ex=W*.47,ey=gy-78+Math.sin(t*4)*4;
+  ctx.save();ctx.translate(ex,ey);ctx.rotate(-.12);ctx.shadowColor='#ffc83d';ctx.shadowBlur=14;ctx.fillStyle='#fff7ea';ctx.fillRect(-16,-11,32,22);ctx.shadowBlur=0;
+  ctx.strokeStyle='#c9a77c';ctx.lineWidth=1.5;ctx.beginPath();ctx.moveTo(-16,-11);ctx.lineTo(0,2);ctx.lineTo(16,-11);ctx.stroke();ctx.fillStyle='#ff3ea5';ctx.fillRect(-9,4,18,5);ctx.restore();
+  ctx=main;
+}
 reset();
+if(!store.get('lore.v5',0))openLore('menu');
 requestAnimationFrame(frame);
 }
 </script>

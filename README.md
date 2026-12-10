@@ -8,6 +8,12 @@ Jogo de parkour nos telhados, com três personagens jogáveis:
 
 Há obstáculo no percurso (caixas, antenas e drones), ranking e corridas ao vivo.
 
+### Novidades da v4
+
+- **5 corações de vida**: cada batida (antena, drone, robô) ou queda no vão tira 1 coração e dá 1,5 s de invencibilidade; quem cai volta no próximo telhado/piso seguro. Só acaba quando zera. Corações de Vida flutuantes recuperam +1 (ou dão +50 pontos com a vida cheia).
+- **Skins & Recompensas**: 4 skins da Luna (Clássica Solar, Neon Púrpura, Ciber Sombra, Aurora Dourada) e 4 do Artemis (Clássica Lima, Fogo Urbano, Gelo Ártico, Valkíria Neon). Saem por meta (fase 1, fase do prédio, fases sem dano, robôs, pontos, fases concluídas) ou com moedas do cofre. Progresso salvo no aparelho (`localStorage`).
+- **Visual**: 3 ciclos de luz nos telhados (Pôr do Sol → Noite Neon → Manhã), paralaxe em 5 camadas, rastro de energia da skin, faíscas de colisão e mais objetos nos telhados.
+
 ## Jogar
 
 Produção: https://salto-urbano.vercel.app
